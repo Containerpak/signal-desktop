@@ -4,7 +4,7 @@
   "name": "Signal Desktop",
   "description": "Private messaging from your desktop.",
   "version": "8.27.0",
-  "image": "ghcr.io/containerpak/signal-desktop@sha256:327def1f911f280ae7d053b1b4d48b425659656a2b1da04f32323c311e456c0c",
+  "image": "ghcr.io/containerpak/signal-desktop@sha256:b4f653cb3c8db7e9940cabf117612e23b67cd4ff6e2c00fc30c7bb28bdddc4a6",
   "binaries": [
     "/usr/bin/signal-desktop"
   ],
